@@ -1,0 +1,43 @@
+WEBVTT
+
+00:00.000 --> 00:02.263
+Welcome to Secure coding.
+
+00:02.263 --> 00:08.417
+It is much easier to prevent a problem than to fix it after release.
+
+00:08.417 --> 00:13.611
+Small habits in everyday work make the biggest difference.
+
+00:14.311 --> 00:15.862
+Check every input.
+
+00:15.862 --> 00:20.858
+Never trust data just because it came from another system.
+
+00:20.858 --> 00:24.307
+Keep passwords and keys out of the code.
+
+00:24.307 --> 00:26.894
+Use the approved secret store.
+
+00:26.894 --> 00:30.551
+Give each service only the access it needs.
+
+00:30.551 --> 00:35.482
+Keep libraries up to date, and check where they come from.
+
+00:36.182 --> 00:39.963
+Every change is read by another engineer.
+
+00:39.963 --> 00:42.729
+Point them to the risky parts.
+
+00:42.729 --> 00:48.913
+When you review, ask what could go wrong, not only whether it works.
+
+00:49.613 --> 00:57.968
+Access to your team's code repositories opens after this course and Change management are both confirmed.
+
+00:57.968 --> 01:02.344
+Finish the full course and quiz in the learning portal.

@@ -1,0 +1,581 @@
+[
+  {
+    "slug": "financial-controls-essentials",
+    "title": "Financial controls essentials",
+    "summary": "Why finance work is checked, and what a control looks like in your day.",
+    "role": "finance",
+    "state": "all",
+    "slides": [
+      {
+        "title": "Why controls matter",
+        "lines": [
+          {
+            "say": "Welcome to Financial controls essentials. Every number we report depends on many small steps being done correctly."
+          },
+          {
+            "say": "A control is a check that catches a mistake before it reaches a report.",
+            "show": "A control catches mistakes early"
+          },
+          {
+            "say": "It also leaves evidence, so an auditor can see who did the work and who reviewed it.",
+            "show": "It leaves evidence of who did what"
+          }
+        ]
+      },
+      {
+        "title": "Controls you will see",
+        "lines": [
+          {
+            "say": "You will meet three kinds of control in your first month."
+          },
+          {
+            "say": "Access controls. You only get the tools your role needs.",
+            "show": "Access: only the tools your role needs"
+          },
+          {
+            "say": "Review controls. A second person checks each journal before it is final.",
+            "show": "Review: a second person checks each journal"
+          },
+          {
+            "say": "And the close checklist, which shows what is done and what is still open.",
+            "show": "Checklist: what is done and what is open"
+          }
+        ]
+      },
+      {
+        "title": "Your part",
+        "lines": [
+          {
+            "say": "Here is what you can do from day one."
+          },
+          {
+            "say": "Start with the close checklist, then read the ledger report.",
+            "show": "Start with the close checklist"
+          },
+          {
+            "say": "If something does not match, flag it to the close lead. Do not fix it quietly.",
+            "show": "Flag open items to the close lead"
+          },
+          {
+            "say": "Keep a note of what you checked and when.",
+            "show": "Record what you checked"
+          }
+        ]
+      },
+      {
+        "title": "What comes next",
+        "lines": [
+          {
+            "say": "This course is one of two you need before you can prepare journals."
+          },
+          {
+            "say": "The other is Segregation of duties.",
+            "show": "Also complete Segregation of duties"
+          },
+          {
+            "say": "Finish the full course and quiz in the learning portal. Your pass counts once it has a completion ID.",
+            "show": "A pass counts once it has a completion ID"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "segregation-of-duties",
+    "title": "Segregation of duties",
+    "summary": "Why no one prepares and approves the same journal.",
+    "role": "finance",
+    "state": "all",
+    "slides": [
+      {
+        "title": "One person, one side",
+        "lines": [
+          {
+            "say": "Welcome to Segregation of duties. The idea is simple."
+          },
+          {
+            "say": "No one should be able to create a financial record and also approve it.",
+            "show": "Create or approve, never both"
+          },
+          {
+            "say": "That way, an error or a fraud is much harder to miss.",
+            "show": "Errors and fraud are harder to miss"
+          }
+        ]
+      },
+      {
+        "title": "Two combinations to know",
+        "lines": [
+          {
+            "say": "Two combinations are always blocked."
+          },
+          {
+            "say": "Preparing a journal and approving a journal.",
+            "show": "Prepare a journal + approve a journal"
+          },
+          {
+            "say": "And creating a vendor and paying a vendor.",
+            "show": "Create a vendor + pay a vendor"
+          }
+        ]
+      },
+      {
+        "title": "What this means for you",
+        "lines": [
+          {
+            "say": "After training, you may be able to prepare journals. A designated reviewer will approve them.",
+            "show": "You prepare, a reviewer approves"
+          },
+          {
+            "say": "Your manager cannot override this rule, even when a deadline is close.",
+            "show": "Managers cannot override the rule"
+          },
+          {
+            "say": "If someone asks you to approve your own work, say no and tell the ledger system owner.",
+            "show": "Never approve your own work"
+          }
+        ]
+      },
+      {
+        "title": "What comes next",
+        "lines": [
+          {
+            "say": "Finish the full course and quiz in the learning portal.",
+            "show": "Finish the full course and quiz"
+          },
+          {
+            "say": "When both finance courses are confirmed, you become eligible to prepare journals. You can start once the ledger shows the permission as active.",
+            "show": "Start once the ledger shows it as active"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "security-awareness",
+    "title": "Security awareness",
+    "summary": "Simple habits that keep your account and our data safe.",
+    "role": "all",
+    "state": "all",
+    "slides": [
+      {
+        "title": "You are the first line of defense",
+        "lines": [
+          {
+            "say": "Welcome to Security awareness. Most security problems start with one ordinary click."
+          },
+          {
+            "say": "A few simple habits stop most of them.",
+            "show": "Simple habits stop most problems"
+          }
+        ]
+      },
+      {
+        "title": "Protect your sign-in",
+        "lines": [
+          {
+            "say": "Use a different password for every account, and never share one. Nobody from IT will ask for it.",
+            "show": "Never share a password, even with IT"
+          },
+          {
+            "say": "Register both security keys. Carry one, and keep the other somewhere safe.",
+            "show": "Register both security keys"
+          },
+          {
+            "say": "Never approve a sign-in request that you did not start.",
+            "show": "Only approve sign-ins you started"
+          }
+        ]
+      },
+      {
+        "title": "Spot a suspicious message",
+        "lines": [
+          {
+            "say": "Slow down when a message pushes you to act quickly.",
+            "show": "It pushes you to act fast"
+          },
+          {
+            "say": "Be careful if it asks for payment or for your sign-in details.",
+            "show": "It asks for payment or sign-in details"
+          },
+          {
+            "say": "Do not open links or attachments you were not expecting.",
+            "show": "It has a link or file you did not expect"
+          }
+        ]
+      },
+      {
+        "title": "If something looks wrong",
+        "lines": [
+          {
+            "say": "Report it to the IT service desk, then delete the message.",
+            "show": "Report it to the IT service desk"
+          },
+          {
+            "say": "Reporting a genuine message by mistake is fine. Staying quiet is not.",
+            "show": "When in doubt, report it"
+          },
+          {
+            "say": "Now finish the full course and quiz in the learning portal.",
+            "show": "Finish the full course and quiz"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "data-privacy",
+    "title": "Data privacy",
+    "summary": "How to handle personal and customer information with care.",
+    "role": "all",
+    "state": "all",
+    "slides": [
+      {
+        "title": "What counts as personal data",
+        "lines": [
+          {
+            "say": "Welcome to Data privacy. Personal data is anything that can identify a person."
+          },
+          {
+            "say": "That includes names, contact details and employee records.",
+            "show": "Names, contact details, employee records"
+          },
+          {
+            "say": "Bank details, tax numbers and identity documents need extra care.",
+            "show": "Extra care: bank, tax and identity details"
+          }
+        ]
+      },
+      {
+        "title": "Three questions to ask",
+        "lines": [
+          {
+            "say": "Before you use personal data, ask three questions."
+          },
+          {
+            "say": "Do I need it for this task?",
+            "show": "Do I need it for this task?"
+          },
+          {
+            "say": "Am I using the approved tool?",
+            "show": "Am I using the approved tool?"
+          },
+          {
+            "say": "Is everyone I am sharing it with meant to see it?",
+            "show": "Should everyone here see it?"
+          }
+        ]
+      },
+      {
+        "title": "Share it safely",
+        "lines": [
+          {
+            "say": "Never send bank details, tax numbers or identity documents by email or chat.",
+            "show": "Never by email or chat"
+          },
+          {
+            "say": "Use the secure form link from People Operations instead.",
+            "show": "Use the secure form link"
+          },
+          {
+            "say": "The same applies to the AI assistant. Do not type those details into it.",
+            "show": "Do not give them to the AI assistant"
+          }
+        ]
+      },
+      {
+        "title": "If something goes wrong",
+        "lines": [
+          {
+            "say": "If you share something by mistake, report it to the IT service desk straight away. Early reports are easier to fix.",
+            "show": "Report mistakes straight away"
+          },
+          {
+            "say": "Now finish the full course and quiz in the learning portal.",
+            "show": "Finish the full course and quiz"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "company-and-product-overview",
+    "title": "Company and product overview",
+    "summary": "How the teams fit together, and where to go for help.",
+    "role": "all",
+    "state": "all",
+    "slides": [
+      {
+        "title": "Welcome",
+        "lines": [
+          {
+            "say": "Welcome, and congratulations on your new role. This overview shows how the pieces fit together."
+          },
+          {
+            "say": "You will see how teams work, and who to ask when you need help.",
+            "show": "How teams work and who to ask"
+          }
+        ]
+      },
+      {
+        "title": "How our teams connect",
+        "lines": [
+          {
+            "say": "Engineering and product teams build and improve what customers use.",
+            "show": "Product and engineering build it"
+          },
+          {
+            "say": "Sales, consulting and support help customers get value from it.",
+            "show": "Sales, consulting and support help customers"
+          },
+          {
+            "say": "Finance, IT and People Operations keep the company running well.",
+            "show": "Finance, IT and People keep us running"
+          }
+        ]
+      },
+      {
+        "title": "Who to ask",
+        "lines": [
+          {
+            "say": "For accounts or a tool that will not open, ask the IT service desk.",
+            "show": "Tools and accounts: IT service desk"
+          },
+          {
+            "say": "For pay, benefits or your job record, ask People Operations.",
+            "show": "Pay and benefits: People Operations"
+          },
+          {
+            "say": "For courses, ask Learning Operations.",
+            "show": "Courses: Learning Operations"
+          }
+        ]
+      },
+      {
+        "title": "Your first 90 days",
+        "lines": [
+          {
+            "say": "You are offered a check-in during week one, and again at days 30, 60 and 90.",
+            "show": "Check-ins in week 1 and at days 30, 60, 90"
+          },
+          {
+            "say": "They are there to help you, not to score you.",
+            "show": "They help you, they do not score you"
+          },
+          {
+            "say": "Take your time, ask questions, and finish the full course in the learning portal.",
+            "show": "Finish the full course by day 90"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "california-harassment-prevention",
+    "title": "California harassment prevention",
+    "summary": "What respectful work looks like, and how to get help.",
+    "role": "all",
+    "state": "CA",
+    "slides": [
+      {
+        "title": "A respectful workplace",
+        "lines": [
+          {
+            "say": "Welcome. Everyone has the right to work without harassment."
+          },
+          {
+            "say": "This course is for employees whose work state is California, including hybrid employees.",
+            "show": "For employees who work in California"
+          },
+          {
+            "say": "Respect applies in the office, online and at work events.",
+            "show": "In the office, online and at events"
+          }
+        ]
+      },
+      {
+        "title": "What to look out for",
+        "lines": [
+          {
+            "say": "Harassment can be words, actions, images or messages that are unwelcome.",
+            "show": "Unwelcome words, actions, images or messages"
+          },
+          {
+            "say": "It can come from a manager, a coworker or someone outside the company.",
+            "show": "It can come from anyone at work"
+          },
+          {
+            "say": "If it happened to you, it is not your fault.",
+            "show": "It is never your fault"
+          }
+        ]
+      },
+      {
+        "title": "How to get help",
+        "lines": [
+          {
+            "say": "Speak to a People Operations contact. You can go to them directly, without telling your manager first.",
+            "show": "Contact People Operations directly"
+          },
+          {
+            "say": "You do not need to explain the details to the AI assistant. It will pass you to a person.",
+            "show": "The assistant passes you to a person"
+          },
+          {
+            "say": "If you see something happen to someone else, you can raise it too.",
+            "show": "You can speak up for others"
+          }
+        ]
+      },
+      {
+        "title": "What comes next",
+        "lines": [
+          {
+            "say": "Complete the full course in the learning portal by day 90. The portal assigns the version that is right for your level.",
+            "show": "Finish the full course by day 90"
+          },
+          {
+            "say": "For questions about how California rules apply to you, ask People Operations.",
+            "show": "Questions? Ask People Operations"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "secure-coding",
+    "title": "Secure coding",
+    "summary": "Habits that keep problems out of the code you ship.",
+    "role": "engineering",
+    "state": "all",
+    "slides": [
+      {
+        "title": "Security starts with you",
+        "lines": [
+          {
+            "say": "Welcome to Secure coding. It is much easier to prevent a problem than to fix it after release."
+          },
+          {
+            "say": "Small habits in everyday work make the biggest difference.",
+            "show": "Small habits make the difference"
+          }
+        ]
+      },
+      {
+        "title": "Four habits",
+        "lines": [
+          {
+            "say": "Check every input. Never trust data just because it came from another system.",
+            "show": "Check every input"
+          },
+          {
+            "say": "Keep passwords and keys out of the code. Use the approved secret store.",
+            "show": "Keep secrets out of the code"
+          },
+          {
+            "say": "Give each service only the access it needs.",
+            "show": "Give the least access needed"
+          },
+          {
+            "say": "Keep libraries up to date, and check where they come from.",
+            "show": "Keep libraries up to date"
+          }
+        ]
+      },
+      {
+        "title": "Use the review",
+        "lines": [
+          {
+            "say": "Every change is read by another engineer. Point them to the risky parts.",
+            "show": "Point reviewers to the risky parts"
+          },
+          {
+            "say": "When you review, ask what could go wrong, not only whether it works.",
+            "show": "Ask what could go wrong"
+          }
+        ]
+      },
+      {
+        "title": "What comes next",
+        "lines": [
+          {
+            "say": "Access to your team's code repositories opens after this course and Change management are both confirmed.",
+            "show": "Next: complete Change management"
+          },
+          {
+            "say": "Finish the full course and quiz in the learning portal.",
+            "show": "Finish the full course and quiz"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "change-management",
+    "title": "Change management",
+    "summary": "How a change gets safely from your laptop to customers.",
+    "role": "engineering",
+    "state": "all",
+    "slides": [
+      {
+        "title": "Why we manage change",
+        "lines": [
+          {
+            "say": "Welcome to Change management. Most outages begin with a change that nobody else checked."
+          },
+          {
+            "say": "A clear path keeps customers safe and helps you move with confidence.",
+            "show": "A clear path keeps customers safe"
+          }
+        ]
+      },
+      {
+        "title": "The path of a change",
+        "lines": [
+          {
+            "say": "Describe what you are changing, and why.",
+            "show": "1. Describe the change"
+          },
+          {
+            "say": "Test it, and record the result.",
+            "show": "2. Test it"
+          },
+          {
+            "say": "Ask another engineer to review it.",
+            "show": "3. Get a review"
+          },
+          {
+            "say": "Release it with a plan to undo it.",
+            "show": "4. Release with a way back"
+          }
+        ]
+      },
+      {
+        "title": "One rule to remember",
+        "lines": [
+          {
+            "say": "You may never write a change and release it alone.",
+            "show": "Never write and release alone"
+          },
+          {
+            "say": "This stays true when it is urgent. An urgent change still needs a second person.",
+            "show": "Urgent changes need a second person too"
+          }
+        ]
+      },
+      {
+        "title": "What comes next",
+        "lines": [
+          {
+            "say": "Finish the full course and quiz in the learning portal.",
+            "show": "Finish the full course and quiz"
+          },
+          {
+            "say": "When this course and Secure coding are both confirmed, access to your team's repositories can be released.",
+            "show": "Repository access can then be released"
+          }
+        ]
+      }
+    ]
+  }
+]

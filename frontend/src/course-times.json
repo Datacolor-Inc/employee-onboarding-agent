@@ -1,0 +1,50 @@
+{
+  "financial-controls-essentials": [
+    0.0,
+    22.4,
+    43.2,
+    61.4
+  ],
+  "segregation-of-duties": [
+    0.0,
+    16.6,
+    29.2,
+    48.9
+  ],
+  "security-awareness": [
+    0.0,
+    11.8,
+    32.7,
+    47.7
+  ],
+  "data-privacy": [
+    0.0,
+    20.4,
+    35.3,
+    54.9
+  ],
+  "company-and-product-overview": [
+    0.0,
+    13.0,
+    31.3,
+    48.5
+  ],
+  "california-harassment-prevention": [
+    0.0,
+    18.2,
+    36.1,
+    57.2
+  ],
+  "secure-coding": [
+    0.0,
+    14.3,
+    36.2,
+    49.6
+  ],
+  "change-management": [
+    0.0,
+    14.5,
+    29.0,
+    41.4
+  ]
+}

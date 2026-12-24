@@ -1,0 +1,50 @@
+@import "tailwindcss";
+@import "@fontsource-variable/ibm-plex-sans";
+
+@theme {
+  --font-sans: "IBM Plex Sans Variable", system-ui, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, monospace;
+
+  --color-navy: #011f47;
+  --color-navy-hover: #0b3166;
+  --color-ink: #17212e;
+  --color-muted: #586474;
+  --color-line: #dfe4ea;
+  --color-canvas: #f6f8fa;
+  --color-tint: #edf1f6;
+
+  --color-good: #00702c;
+  --color-good-tint: #e5f3ea;
+  --color-warn: #7d5600;
+  --color-warn-tint: #fdf3d6;
+  --color-bad: #ad0b0a;
+  --color-bad-tint: #fbe9e9;
+  --color-info: #1d4f91;
+  --color-info-tint: #e8effa;
+
+  --animate-flow: flow 1.5s ease-in-out infinite;
+  --animate-caret: caret 1s steps(2) infinite;
+  --animate-enter: enter 180ms ease-out;
+  --animate-sheet: sheet 200ms ease-out;
+
+  /* The logo's dots move toward the green one, one column after another. */
+  @keyframes flow {
+    0%, 70%, 100% { transform: translateX(0); opacity: 0.35; }
+    30% { transform: translateX(150px); opacity: 1; }
+  }
+  @keyframes caret { to { opacity: 0; } }
+  @keyframes enter { from { opacity: 0; transform: translateY(4px); } }
+  @keyframes sheet { from { transform: translateX(24px); opacity: 0; } }
+}
+
+@layer base {
+  html, body, #root { height: 100%; }
+  body { @apply bg-canvas font-sans text-[15px] leading-normal text-ink antialiased; }
+  button:not(:disabled) { cursor: pointer; }
+  :focus-visible { @apply outline-2 outline-offset-2 outline-info; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 3s !important; transition: none !important; }
+  @keyframes flow { 0%, 100% { opacity: 0.35; } 50% { opacity: 1; } }
+}
