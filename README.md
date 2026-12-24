@@ -143,7 +143,7 @@ You need:
 **1. Get the code**
 
 ```bash
-git clone https://github.com/Datacolor-Inc/employee-onboarding-agent.git
+git clone https://github.com/samith2002/employee-onboarding-agent.git
 cd employee-onboarding-agent
 cp .env.example .env
 ```
